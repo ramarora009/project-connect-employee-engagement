@@ -16,7 +16,11 @@ This is an academic proposal. The report presents recommendations and pilot targ
 
 ## Report
 
-[Open the original report](https://ramarora09.com/documents/Project_CONNECT_Reliance_Industries.pdf).
+[Open the report in this repository](documents/Project_CONNECT_Reliance_Industries.pdf) · [Portfolio copy](https://ramarora09.com/documents/Project_CONNECT_Reliance_Industries.pdf).
+
+## Project preview
+
+![Project CONNECT proposal poster showing six areas for improving employee engagement and communication among contract workers](assets/projects/project-connect.jpg)
 
 ## Portfolio and attribution
 
